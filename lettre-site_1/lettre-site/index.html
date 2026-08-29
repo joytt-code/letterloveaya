@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<title>pour toi.</title>
+<meta name="theme-color" content="#0D0A0D">
+<meta name="description" content="pour toi.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,340;0,9..144,440;1,9..144,420&family=Newsreader:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Grain / texture très légère en fond, purement décorative -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- Conteneur des petits cœurs animés, généré dynamiquement -->
+<div id="heartLayer" class="heart-layer" aria-hidden="true"></div>
+
+<!-- Bouton musique, discret, flottant -->
+<button id="musicToggle" class="music-toggle" type="button" hidden>
+  <span class="music-toggle__icon" aria-hidden="true">♪</span>
+</button>
+<audio id="bgAudio" preload="none" loop></audio>
+
+<!-- Bouton retour, discret, flottant (visible uniquement dans la lettre) -->
+<button id="backButton" class="back-button" type="button" hidden aria-label="Page précédente">
+  <span aria-hidden="true">←</span>
+</button>
+
+<main id="stage" class="stage">
+
+  <!-- Écran 1 : accueil -->
+  <section class="screen" data-screen="landing" aria-hidden="false">
+    <div class="screen__inner">
+      <h1 class="landing__title" id="landingTitle"></h1>
+      <div class="landing__flourish" aria-hidden="true"></div>
+      <button class="btn btn--ghost landing__open" id="openButton" type="button"></button>
+    </div>
+  </section>
+
+  <!-- Écran 2 : introduction -->
+  <section class="screen" data-screen="intro" aria-hidden="true">
+    <div class="screen__inner">
+      <p class="intro__line intro__line--1" id="introLine1"></p>
+      <p class="intro__line intro__line--2" id="introLine2"></p>
+      <button class="btn btn--ghost intro__continue" id="introContinue" type="button"></button>
+    </div>
+  </section>
+
+  <!-- Écran 3 : la lettre (pages générées dynamiquement) -->
+  <section class="screen screen--letter" data-screen="letter" aria-hidden="true">
+    <div class="letter__page" id="letterPage"></div>
+
+    <div class="letter__nav">
+      <div class="letter__progress" aria-hidden="true">
+        <div class="letter__progress-bar" id="progressBar"></div>
+      </div>
+      <div class="letter__counter" id="letterCounter"></div>
+      <button class="btn btn--ghost letter__continue" id="letterContinue" type="button"></button>
+    </div>
+  </section>
+
+  <!-- Écran 4 : fin -->
+  <section class="screen" data-screen="ending" aria-hidden="true">
+    <div class="screen__inner">
+      <p class="ending__thanks" id="endingThanks"></p>
+      <p class="ending__birthday" id="endingBirthday"></p>
+      <p class="ending__final" id="endingFinal"></p>
+      <div class="ending__photo" id="endingPhoto"></div>
+    </div>
+  </section>
+
+</main>
+
+<script src="content.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

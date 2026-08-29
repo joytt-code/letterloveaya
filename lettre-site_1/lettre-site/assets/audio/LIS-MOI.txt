@@ -1,0 +1,6 @@
+Dépose ici un fichier musique.mp3 (léger, quelques Mo maximum) si tu
+veux une musique optionnelle. Le nom attendu est "musique.mp3" (modifiable
+dans content.js, section "music").
+
+Si aucun fichier n'est présent, le petit bouton ♪ reste simplement caché
+et rien ne se casse.

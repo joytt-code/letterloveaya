@@ -1,0 +1,18 @@
+Dépose ici tes photos, idéalement en .webp ou .avif (ou .jpg si tu ne
+peux pas convertir), avec des noms simples : souvenir-1.jpg, surprise-1.jpg,
+finale.jpg, etc.
+
+Les noms attendus par défaut (modifiables dans content.js) :
+- souvenir-1.jpg   -> page 2 de la lettre
+- surprise-1.jpg   -> surprise de la page 5
+- finale.jpg       -> photo de l'écran final
+
+Conseils :
+- Redimensionne tes photos à une largeur réaliste pour un téléphone
+  (environ 1000-1200 px de large suffit largement, inutile de mettre
+  des fichiers de plusieurs Mo).
+- Des outils comme squoosh.app permettent de convertir en WebP/AVIF
+  et de compresser sans perte de qualité visible, gratuitement.
+
+Tant qu'aucune photo n'est ajoutée, les emplacements photo restent
+simplement invisibles ou affichent un cadre discret — rien ne casse.
